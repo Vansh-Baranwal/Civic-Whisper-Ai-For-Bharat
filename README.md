@@ -105,5 +105,5 @@ README.md — Project overview and quick understanding guide
 
 ## Team
 
-Team Name: Algo Hack
+Team Name: Algo Hack </br>
 Team Members: Vansh Baranwal, Poorvik A, Harshit Raj, Nitish Kumar Sah
